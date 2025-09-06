@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Computer Studies Department</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/png" href="assets/images/csd.png">
+    <!-- ✅ Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <nav id="navbar">
+        <div class="logo">
+            <img src="assets/images/csd.png" alt="CSD Logo">
+            <span>Computer Studies Department</span>
+        </div>
+
+        <div class="hamburger" id="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+
+        <div class="links">
+            <a href="#" class="active">Home</a>
+            <a href="#">Projects</a>
+            <a href="#">Officers</a>
+            <a href="#">Committee</a>
+            <a href="#">Transparency</a>
+            <a href="#">About us</a>
+            <span class="search-icon">&#128269;</span>
+        </div>
+    </nav>
+
+    <!-- ✅ Sidebar (hidden by default) -->
+    <div class="sidebar" id="sidebar">
+        <a href="#">Home</a>
+        <a href="#">Projects</a>
+        <a href="#">Officers</a>
+        <a href="#">Committee</a>
+        <a href="#">Transparency</a>
+        <a href="#">About us</a>
+    </div>
+
+    <div class="content">
+        <div class="navbarnner">
+            <img src="assets/images/cover.png" alt="CSD Cover Photo">
+        </div>
+        <hr>
+
+        <div class="officer-wrapper">
+            <section class="officerpanel">
+                <img src="assets/images/main officers.png" alt="Main Officers">
+            </section>
+
+            <section class="officerlist">
+                <h2>INNOVATION</h2>
+                <h3 class="officer-title">
+                    CSD <span class="officer-highlight">Officers</span>
+                </h3>
+
+                <p class="officer-subtitle">
+                    Presented by: <strong class="dept-name">Computer Studies Department</strong> Officers
+                </p>
+
+                <p class="officer-president">- CSD PRESIDENT</p>
+                <ul>
+                    <li>ZACHARY KYLE REGAL - <strong>PRESIDENT</strong></li>
+                    <li>LEA HILLARIO - <strong>VICE PRESIDENT</strong></li>
+                    <li>JAYVEE NACINO - <strong>EXTERNAL VICE PRESIDENT</strong></li>
+                    <li>JELA MAE CORPUZ - <strong>SECRETARY</strong></li>
+                    <li>KEN CHELSY MIRADOR - <strong>TREASURER</strong></li>
+                    <li>MARIA ROSENDA CONGE - <strong>AUDITOR</strong></li>
+                    <li>KRISTIN JHOY KALAW - <strong>BUSINESS MANAGER</strong></li>
+                    <li>ICY VERGARA - <strong>BUSINESS MANAGER</strong></li>
+                    <li>JAYMAE DE VEGA - <strong>BUSINESS MANAGER</strong></li>
+                    <li>MARC ELFER MOLON - <strong>MEDIA</strong></li>
+                    <li>HEINNAH ESORES - <strong>1st YEAR REPRESENTATIVE</strong></li>
+                    <li>JOELINA RAMOS - <strong>2nd YEAR REPRESENTATIVE</strong></li>
+                    <li>ANNE GARCENILA - <strong>3rd YEAR REPRESENTATIVE</strong></li>
+                    <li>VERGEL MOLINA - <strong>4th YEAR REPRESENTATIVE</strong></li>
+                </ul>
+                <div class="officerbtn">
+                    <a href="#" class="btn">GET TO KNOW!</a>
+                </div>
+            </section>
+        </div>
+        <hr style="margin-top: -40px;">
+    </div>
+    <footer class="footer">
+        <div class="footer-container">
+            <p>&copy; 2025 Computer Studies Department. All Rights Reserved.</p>
+
+        </div>
+    </footer>
+    <script>
+        const navbar = document.getElementById('navbar');
+        const links = document.querySelectorAll('.links a');
+        const hamburger = document.getElementById('hamburger');
+        const sidebar = document.getElementById('sidebar');
+
+        window.addEventListener('scroll', () => {
+            // pc
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+
+            // mobile
+            if (window.innerWidth <= 1024) {
+                if (window.scrollY > 50) {
+                    navbar.classList.add('show');
+                } else {
+                    navbar.classList.remove('show');
+                }
+            }
+
+            // ✅ hide sidebar automatically when scrolling up
+            if (window.scrollY < lastScrollY) {
+                sidebar.classList.remove('show');
+            }
+            lastScrollY = window.scrollY;
+        });
+
+        links.forEach(link => {
+            link.addEventListener('click', function (e) {
+                e.preventDefault();
+                links.forEach(l => l.classList.remove('active'));
+                this.classList.add('active');
+            });
+        });
+
+        // toggle sidebar with hamburger
+        hamburger.addEventListener('click', () => {
+            sidebar.classList.toggle('show');
+        });
+
+        // track last scroll position
+        let lastScrollY = window.scrollY;
+    </script>
+
+
+</body>
+
+</html>

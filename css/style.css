@@ -1,0 +1,324 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 40px;
+    background-color: transparent;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 40px;
+    z-index: 1000;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+nav.scrolled {
+    background-color: #5c1c78;
+    color: white;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+nav.scrolled .links a {
+    color: white;
+}
+
+.navbarnner {
+    margin-top: -60px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 18px;
+    color: white;
+}
+
+.logo img {
+    height: 40px;
+}
+
+.links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.links a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    margin-right: 20px;
+    font-size: 14px;
+    font-weight: normal;
+}
+
+.links a.active {
+    font-weight: bold;
+}
+
+.links a:hover {
+    text-decoration: underline;
+}
+
+.search-icon {
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.content {
+    background: linear-gradient(#fff3e6, #ffffff);
+    padding-top: 60px;
+}
+
+.content hr {
+    background-color: #8a1bd4;
+    height: 1px;
+    width: 90%;
+    margin: 20px auto;
+}
+
+.content img {
+    max-width: 100%;
+    height: auto;
+}
+
+.officer-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    margin: 40px 20px;
+}
+
+.officerpanel {
+    flex: 1;
+}
+
+.officerpanel h2 {
+    color: #5c1c78;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+.officerpanel img {
+    width: 100%;
+    max-width: 600px;
+    margin-top: 20px;
+}
+
+.officerlist {
+    flex: 1;
+    margin-left: -20px;
+}
+
+.officerlist ul {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.officerlist h2 {
+    background-color: #5c1c78;
+    width: fit-content;
+    padding: 5px 20px;
+    color: white;
+    text-align: center;
+}
+
+.officerbtn {
+    background-color: #5c1c78;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    text-align: center;
+    display: inline-block;
+    font-size: 16px;
+    margin: 10px 0;
+    cursor: pointer;
+    width: 90%;
+}
+
+.officerbtn .btn {
+    color: white;
+    text-decoration: none;
+}
+
+.officer-title {
+    font-size: 45px;
+    margin-top: 20px;
+}
+
+.officer-highlight {
+    color: #5c1c78;
+}
+
+.officer-subtitle {
+    margin-top: -30px;
+}
+
+.officer-subtitle .dept-name {
+    color: #5c1c78;
+}
+
+.officer-president {
+    font-size: 13px;
+    margin-top: -12px;
+    padding-bottom: 20px;
+}
+
+.hamburger {
+    display: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: white;
+    margin-right: 30px;
+}
+
+.sidebar {
+    position: fixed;
+    top: 45px;
+    left: -240px;
+    width: 140px;
+    height: 100%;
+    background: #5c1c78;
+    padding: 20px;
+    transition: left 0.3s ease-in-out;
+    z-index: 2000;
+}
+
+.sidebar.show {
+    left: 0;
+}
+
+.sidebar a {
+    display: block;
+    padding: 12px 0;
+    color: white;
+    text-decoration: none;
+}
+
+.footer {
+    background: #5c1c78;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    margin-top: 0px;
+
+}
+
+
+.footer-container p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+
+
+@media (max-width: 1024px) {
+    .officer-wrapper {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .officerpanel img {
+        width: 90%;
+        margin: 20px auto;
+        display: block;
+        margin-top: -20px;
+    }
+
+    .officerlist {
+        width: 90%;
+        margin: 20px auto;
+        margin-top: -20px;
+    }
+
+    .officer-title {
+        font-size: 30px;
+        text-align: left;
+    }
+
+    .officer-subtitle {
+        text-align: left;
+        margin-top: -20px;
+        font-size: 12px;
+    }
+
+    .officerlist ul {
+        padding-left: 20px;
+        font-size: 12px;
+    }
+
+    .links {
+        display: none;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    .officer-president {
+        font-size: 13px;
+    }
+}
+
+@media (min-width: 1025px) {
+    .sidebar {
+        display: none;
+    }
+}
+
+@media (max-width: 600px) {
+    nav {
+        padding: 10px 20px;
+    }
+
+    .logo {
+        font-size: 14px;
+    }
+
+    .logo img {
+        height: 30px;
+    }
+
+    .officer-title {
+        font-size: 24px;
+    }
+
+    .officerlist h2 {
+        font-size: 13px;
+    }
+
+    .officerbtn {
+        font-size: 14px;
+        padding: 8px 12px;
+        width: 90%;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+        font-size: 12px;
+    }
+
+    .social-links {
+        margin-top: 10px;
+    }
+}
+
+@media (max-width: 1024px) {
+    nav {
+        transform: translateY(-100%);
+        transition: transform 0.3s ease-in-out;
+    }
+
+    nav.show {
+        transform: translateY(0);
+    }
+}
