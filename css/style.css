@@ -203,6 +203,54 @@ nav.scrolled .links a {
     text-decoration: none;
 }
 
+.csd-projects {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    /* space between the two cards */
+    margin: 40px 0;
+}
+
+.project-card {
+    width: 220px;
+    text-align: center;
+    background: #5c1c78;
+    padding: 20px;
+    border-radius: 6px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.project-img {
+    width: 100%;
+    height: auto;
+    margin-top: -40px;
+    margin-bottom: -50px;
+}
+
+.project-title {
+    font-size: 14px;
+    font-weight: bold;
+    margin: 10px 0;
+    color: #ffffff;
+}
+
+.project-btn {
+    width: 100%;
+    padding: 10px;
+    font-size: 13px;
+    font-weight: bold;
+    background: #8e1eaa;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.project-btn:hover {
+    background: #8b1bcc;
+}
+
+
 .footer {
     background: #5c1c78;
     color: white;
@@ -266,6 +314,17 @@ nav.scrolled .links a {
     .officer-president {
         font-size: 13px;
     }
+
+    .csd-projects {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .project-card {
+        width: 80%;
+        max-width: 300px;
+    }
 }
 
 @media (min-width: 1025px) {
@@ -309,6 +368,19 @@ nav.scrolled .links a {
 
     .social-links {
         margin-top: 10px;
+    }
+
+    .project-card {
+        width: 90%;
+    }
+
+    .project-title {
+        font-size: 13px;
+    }
+
+    .project-btn {
+        font-size: 12px;
+        padding: 8px;
     }
 }
 
